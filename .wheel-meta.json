@@ -1,21 +1,23 @@
 {
   "wheel_id": 89,
+  "structure": "wheel",
   "slug": "afb-vc-108",
-  "project": "adelaide-finance-broker-guide-av-108",
-  "parent_t1_ref": "afb-vc-001",
+  "project": "adelaide-finance-broker-guide-6f60c3e1f6f020fa3bc7ca3274975e8ef",
+  "parent_t1_ref": "afb-vc-151",
   "node_role": "feeder",
   "money_target": "adelaidefinancebroker.com.au",
   "primary_kw": "adelaide finance broker guide",
-  "intended_url": "https://adelaide-finance-broker-guide-av-108.onrender.com/",
+  "intended_url": "https://sitesau.github.io/afb-vc-108/",
+  "writeback_nonce": "0c76e337cee645f7",
   "links": [
     {
-      "target_url": "https://adelaide-finance-broker-av-150.onrender.com/",
+      "target_url": "https://sitesau.github.io/afb-vc-151/",
       "anchor": "adelaide finance broker",
       "rel": "follow"
     },
     {
-      "target_url": "https://adelaide-finance-broker-av-150.onrender.com/",
-      "anchor": "adelaide finance broker",
+      "target_url": "https://sitesau.github.io/afb-vc-109/",
+      "anchor": "adelaide finance broker comparison",
       "rel": "follow"
     }
   ]
